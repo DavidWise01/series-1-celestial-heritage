@@ -13,7 +13,7 @@ not append-only; it re-derives its own hub.
 
 ---
 
-## The deck — 14 standalone instruments
+## The deck — 16 standalone instruments
 
 No network, system fonts, fail-loud. Each is a single self-contained HTML file.
 
@@ -33,6 +33,12 @@ No network, system fonts, fail-loud. Each is a single self-contained HTML file.
 | `series1_toroid.html`           | STRUCTURE | inner toroid — frozen myth-weave |
 | `series1_outer_toroid.html`     | REFERENCE\* | outer toroid — timed shell (*proportional, not integrated*) |
 | `series1_adoption_charter.html` | STRUCTURE | the moons adopted, tethered to Ra |
+| `series1_edges.html`            | MEASURE   | **the edges of the corpus** — a boundary atlas: the missing seat (Earth), the soft dwarf-planet frontier, the hard interstellar wall (3I/ATLAS) |
+| `series1_tropes.html`           | MEASURE   | **the trope distillation** — ten pop-culture afterlives measured down to 8 tropes; INVERT dominant |
+
+**The measures** turn the deck's lens on itself. The **mapping is sourced (LIT)**; the
+**numeric placements are interpretive (AMBER)**. They analyze the deck — they do not alter
+the 10-body ring-seal, which still verifies unchanged.
 
 **The seal & labels:** `series1.dlw` (the ring record, JSON) · `series1_seal.html` (live,
 tamper-evident, zero-network self-verifier) · `SERIES1_TIER_LABEL.txt` · `SERIES1_ASSAY.txt`
