@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 2039
+slug  : series-1-celestial-heritage
+seal  : 3f1bfe08f5ed258cebbd088d1b91efb42a36220a1382c864691f6f5778b158e7
+prev  : f41e8824ea729ce2f28179ce15b22c83fd7e8d737a4de261c0ba4e43c177da60
+link  : bd0b3ee24b73eef2309f333244ce105060252f3eabae7a51b68ce85fc90e3005
+head  : fa83e0f6d51f00175e042d45e42d5e1e569b21780ca5a124601c582ebccd2108
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
